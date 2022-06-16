@@ -1,2 +1,3 @@
-<img width="1240" alt="173482775-9d4ad0bd-c46c-4206-96f7-98e898ece70d" src="https://user-images.githubusercontent.com/38485611/174194552-aa7fd2f1-9da0-497e-9893-4bc96cd32eca.png">
+<img width="1567" alt="スクリーンショット_2022-06-17_8_31_47" src="https://user-images.githubusercontent.com/38485611/174194974-d07213bd-2b88-47a8-a357-239c18fc75ab.png">
+<img width="1567" alt="スクリーンショット_2022-06-17_8_32_05" src="https://user-images.githubusercontent.com/38485611/174194978-afe543d2-9e58-4958-bff0-382a8742a499.png">
 
